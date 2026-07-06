@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="ro">
+ <head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20260706-05-21290da"}');</script><script src="/_sdk/f432b76fb310b513.telemetry_sdk.js" integrity="sha512-9FJQ55EKmmqhyyik8BhrMVfm0+iYYfb8uOlRsjtkxJMEI97qOVEI4PnHohDjQAtvAep0IOEpdQ64eki0sz62ug=="></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Potol Shaworma by Gourmonde | Cea mai bună shaorma din Chiajna</title>
+  <meta name="description" content="Shaorma, kebab și cheesy shaorma proaspete, gătite pe loc în Chiajna. Comandă online sau vino la noi — deschis non-stop 10:00-23:00!">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Caveat:wght@700&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#C8341C',
+            brandDark: '#9E2A16',
+            orange: '#F2994A',
+            gold: '#E8A33D',
+            cream: '#FFF8F0',
+            bej: '#F5E9DA',
+            coal: '#2B1D15',
+            olive: '#6B8E4E'
+          },
+          fontFamily: {
+            display: ['Fraunces', 'serif'],
+            body: ['Plus Jakarta Sans', 'sans-serif'],
+            hand: ['Caveat', 'cursive']
+          }
+        }
+      }
+    }
+    </script>
+  <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        .tab-active { border-bottom: 3px solid #C8341C; color: #C8341C; }
+        .card-hover:hover { transform: scale(1.03); box-shadow: 0 12px 40px rgba(200,52,28,0.15); }
+        .card-hover { transition: transform 0.3s ease-out, box-shadow 0.3s ease-out; }
+        .shimmer { animation: shimmer 2s infinite; }
+        @keyframes shimmer { 0%,100%{opacity:1} 50%{opacity:0.7} }
+        .hero-overlay { background: linear-gradient(to right, rgba(43,29,21,0.85) 0%, rgba(43,29,21,0.4) 60%, transparent 100%); }
+        @media(max-width:768px){ .hero-overlay { background: linear-gradient(to top, rgba(43,29,21,0.9) 0%, rgba(43,29,21,0.3) 100%); } }
+        .tabs-scroll { overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none; }
+        .tabs-scroll::-webkit-scrollbar { display: none; }
+        .menu-card img { aspect-ratio: 4/3; object-fit: cover; }
+    </style>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Ali Potol Shaworma by Gourmonde",
+      "image": "https://images.pexels.com/photos/2233729/pexels-photo-2233729.jpeg?auto=compress&cs=tinysrgb&w=1920",
+      "address": {"@type": "PostalAddress", "streetAddress": "Strada 1 Decembrie 1918, Nr. 207-209", "addressLocality": "Chiajna", "addressRegion": "Ilfov", "postalCode": "077041", "addressCountry": "RO"},
+      "telephone": "+40722262204",
+      "servesCuisine": ["Turkish", "Kebab", "Shawarma"],
+      "openingHours": "Mo-Su 10:00-23:00",
+      "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "320"}
+    }
+    </script>
+  <script src="/_sdk/0179d719c431a79e.data_sdk.js" type="text/javascript" integrity="sha512-OsRvJkI5GkC3MJQcgotQYotpzrMSX415GiKKgvYdxQEEkzD/fdchShO2FMSy0PJr/tiINMXOk5Vl2zAgg6bUiA=="></script>
+  <script src="/_sdk/0b3af1c300e720aa.resizing_sdk.js" type="text/javascript" integrity="sha512-nX1P6oXZmEY5wCI2lUVg3BwKu1cr0yi+ZpXgZ0Yn90vkSwvpmyzBMvOyD6VLJUtBwFI2dSrw1b6OvORxSggw3w=="></script>
+ </head>
+ <body data-template-id="__page-root" class="min-h-screen bg-cream text-coal"><!-- HEADER -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur shadow-sm">
+   <nav class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between"><a href="#" class="font-display font-bold text-xl text-brand">Ali Potol</a>
+    <div class="hidden md:flex items-center gap-8"><a href="#acasa" class="text-sm font-medium hover:text-brand transition-colors">Acasă</a> <a href="#despre" class="text-sm font-medium hover:text-brand transition-colors">Despre noi</a> <a href="#meniu" class="text-sm font-medium hover:text-brand transition-colors">Meniu</a> <a href="#galerie" class="text-sm font-medium hover:text-brand transition-colors">Galerie</a> <a href="#contact" class="text-sm font-medium hover:text-brand transition-colors">Contact</a>
+    </div><a href="tel:+40722262204" data-template-id="header-cta" class="canva-button hidden md:inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold transition-transform hover:scale-105"></a> <button id="hamburger-btn" class="md:hidden p-2" aria-label="Deschide meniu"> <i data-lucide="menu" class="w-6 h-6"></i> </button>
+   </nav><!-- Mobile menu -->
+   <div id="mobile-menu" class="hidden md:hidden bg-white border-t px-4 pb-4"><a href="#acasa" class="block py-3 font-medium border-b border-gray-100">Acasă</a> <a href="#despre" class="block py-3 font-medium border-b border-gray-100">Despre noi</a> <a href="#meniu" class="block py-3 font-medium border-b border-gray-100">Meniu</a> <a href="#galerie" class="block py-3 font-medium border-b border-gray-100">Galerie</a> <a href="#contact" class="block py-3 font-medium border-b border-gray-100">Contact</a> <a href="tel:+40722262204" class="block mt-3 text-center bg-brand text-white py-3 rounded-full font-semibold">Comandă acum</a>
+   </div>
+  </header><!-- HERO -->
+  <section id="acasa" class="relative w-full" style="height: calc(90 * min(var(--vh, 1vh), 1vh));"><img data-template-id="hero-img" class="canva-image absolute inset-0 w-full h-full object-cover" loading="eager">
+   <div class="hero-overlay absolute inset-0"></div>
+   <div class="relative z-10 flex flex-col justify-center h-full max-w-7xl mx-auto px-6"><span data-template-id="hero-badge" class="canva-tag inline-block w-fit px-4 py-1.5 rounded-full text-sm font-semibold mb-6"></span>
+    <h1 data-template-id="hero-title" class="canva-text font-display font-bold max-w-2xl leading-tight"></h1>
+    <p data-template-id="hero-subtitle" class="canva-text mt-4 max-w-lg text-lg opacity-90"></p>
+    <div class="flex flex-wrap gap-4 mt-8"><a href="#meniu" data-template-id="hero-btn-menu" class="canva-button px-7 py-3.5 rounded-full font-semibold text-base transition-transform hover:scale-105"></a> <a href="tel:+40722262204" data-template-id="hero-btn-call" class="canva-button px-7 py-3.5 rounded-full font-semibold text-base border-2 border-white/40 transition-transform hover:scale-105"></a>
+    </div>
+   </div>
+  </section><!-- DESPRE NOI -->
+  <section id="despre" class="py-20 px-4">
+   <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+    <div class="fade-in">
+     <h2 data-template-id="about-heading" class="canva-text font-display font-bold mb-6"></h2>
+     <p data-template-id="about-text" class="canva-text leading-relaxed mb-8"></p>
+     <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+      <div class="text-center">
+       <div class="w-12 h-12 mx-auto bg-brand/10 rounded-full flex items-center justify-center mb-2">
+        <i data-lucide="beef" class="w-6 h-6 text-brand"></i>
+       </div>
+       <p data-template-id="about-stat-1" class="canva-text text-sm font-semibold"></p>
+      </div>
+      <div class="text-center">
+       <div class="w-12 h-12 mx-auto bg-orange/10 rounded-full flex items-center justify-center mb-2">
+        <i data-lucide="chef-hat" class="w-6 h-6 text-orange"></i>
+       </div>
+       <p data-template-id="about-stat-2" class="canva-text text-sm font-semibold"></p>
+      </div>
+      <div class="text-center">
+       <div class="w-12 h-12 mx-auto bg-gold/10 rounded-full flex items-center justify-center mb-2">
+        <i data-lucide="truck" class="w-6 h-6 text-gold"></i>
+       </div>
+       <p data-template-id="about-stat-3" class="canva-text text-sm font-semibold"></p>
+      </div>
+     </div>
+    </div>
+    <div class="fade-in"><img data-template-id="about-img" class="canva-image w-full rounded-2xl shadow-xl" style="aspect-ratio:4/3; object-fit:cover;" loading="lazy">
+    </div>
+   </div>
+  </section><!-- MENIU -->
+  <section id="meniu" class="py-20 px-4 bg-bej/50">
+   <div class="max-w-7xl mx-auto">
+    <h2 data-template-id="menu-heading" class="canva-text font-display font-bold text-center mb-10"></h2><!-- Tabs -->
+    <div class="tabs-scroll flex gap-2 mb-10 border-b border-gray-200"><button class="tab-btn tab-active whitespace-nowrap px-5 py-3 font-semibold text-sm transition-colors" data-tab="kebab">🌯 Kebab</button> <button class="tab-btn whitespace-nowrap px-5 py-3 font-semibold text-sm text-gray-500 transition-colors" data-tab="farfurie">🍽️ Shaorma farfurie</button> <button class="tab-btn whitespace-nowrap px-5 py-3 font-semibold text-sm text-gray-500 transition-colors" data-tab="lipie">🥙 Shaorma lipie</button> <button class="tab-btn whitespace-nowrap px-5 py-3 font-semibold text-sm text-gray-500 transition-colors" data-tab="racoritoare">🥤 Răcoritoare</button>
+    </div><!-- Menu grids -->
+    <div id="menu-panels"><!-- Kebab -->
+     <div class="menu-panel grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" data-panel="kebab">
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm">
+       <img src="https://imageproxy.wolt.com/assets/68a0231e3b13bfd3a588c208" alt="Kebab pui proaspăt cu legume și sos" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🍽️</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Kebab pui</h3>
+        <p class="text-sm text-gray-500 mt-1">Pui la grătar, salată proaspătă, sos de usturoi</p>
+        <p class="mt-2 font-bold text-brand">36 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm">
+       <img src="https://imageproxy.wolt.com/assets/68a0232e3b13bfd3a588c20b" alt="Kebab vită suculent cu condimente orientale" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🍽️</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Kebab vită</h3>
+        <p class="text-sm text-gray-500 mt-1">Vită marinată, legume crocante, sos picant</p>
+        <p class="mt-2 font-bold text-brand">39 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm">
+       <img src="https://imageproxy.wolt.com/assets/68a023043b13bfd3a588c206" alt="Kebab amestec pui și vită" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🍽️</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Kebab amestec</h3>
+        <p class="text-sm text-gray-500 mt-1">Combinație pui și vită, legume, sos Potol</p>
+        <p class="mt-2 font-bold text-brand">38 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm">
+       <img src="https://imageproxy.wolt.com/assets/693fd61f412f4b47cf4c19f7" alt="Kebab vegan cu falafel și legume" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🍽️</text></svg>'">
+       <div class="p-4">
+        <span class="inline-block px-2 py-0.5 bg-olive/10 text-olive text-xs font-semibold rounded mb-2">Vegan</span>
+        <h3 class="font-semibold">Kebab vegan</h3>
+        <p class="text-sm text-gray-500 mt-1">Falafel crocant, hummus, legume proaspete</p>
+        <p class="mt-2 font-bold text-brand">33 RON</p>
+       </div>
+      </div>
+     </div><!-- Farfurie -->
+     <div class="menu-panel hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" data-panel="farfurie">
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm">
+       <img src="https://imageproxy.wolt.com/assets/68a023563b13bfd3a588c210" alt="Shaorma la farfurie cu pui și garnitură" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🍽️</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Farfurie pui</h3>
+        <p class="text-sm text-gray-500 mt-1">Pui pe grătar, cartofi, salată, sosuri</p>
+        <p class="mt-2 font-bold text-brand">51 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm">
+       <img src="https://imageproxy.wolt.com/assets/68a023483b13bfd3a588c20d" alt="Shaorma la farfurie cu vită" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🍽️</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Farfurie vită</h3>
+        <p class="text-sm text-gray-500 mt-1">Vită fragedă, garnitură bogată, sos special</p>
+        <p class="mt-2 font-bold text-brand">54 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm">
+       <img src="https://imageproxy.wolt.com/assets/693fd733412f4b47cf4c1a52" alt="Shaorma la farfurie amestec" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🍽️</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Farfurie amestec</h3>
+        <p class="text-sm text-gray-500 mt-1">Pui și vită, cartofi aurii, salate mixte</p>
+        <p class="mt-2 font-bold text-brand">52 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm">
+       <img src="https://imageproxy.wolt.com/assets/693fd7211ed68ef1db2c1a67" alt="Shaorma la farfurie vegan" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🍽️</text></svg>'">
+       <div class="p-4">
+        <span class="inline-block px-2 py-0.5 bg-olive/10 text-olive text-xs font-semibold rounded mb-2">Vegan</span>
+        <h3 class="font-semibold">Farfurie vegan</h3>
+        <p class="text-sm text-gray-500 mt-1">Falafel, hummus, legume la grătar</p>
+        <p class="mt-2 font-bold text-brand">43 RON</p>
+       </div>
+      </div>
+     </div><!-- Lipie -->
+     <div class="menu-panel hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" data-panel="lipie">
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm relative">
+       <span class="absolute top-3 right-3 bg-gold text-white text-xs font-bold px-2 py-1 rounded shimmer">⭐ Popular</span><img src="https://imageproxy.wolt.com/assets/68a0263af52a4fe9d4d156d2" alt="Shaorma lipie medie cu pui" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🍽️</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Lipie medie pui</h3>
+        <p class="text-sm text-gray-500 mt-1">Pui marinat, legume crocante, sos Potol</p>
+        <p class="mt-2 font-bold text-brand">42 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm">
+       <img src="https://imageproxy.wolt.com/assets/68a02685f52a4fe9d4d156d9" alt="Shaorma lipie medie cu vită" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🍽️</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Lipie medie vită</h3>
+        <p class="text-sm text-gray-500 mt-1">Vită suculentă, salată, sos de usturoi</p>
+        <p class="mt-2 font-bold text-brand">45 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm relative">
+       <span class="absolute top-3 right-3 bg-gold text-white text-xs font-bold px-2 py-1 rounded shimmer">⭐ Popular</span><img src="https://imageproxy.wolt.com/assets/68a02664f52a4fe9d4d156d8" alt="Shaorma lipie mare cu pui, porție generoasă" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🍽️</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Lipie mare pui</h3>
+        <p class="text-sm text-gray-500 mt-1">Porție XXL, pui fraged, toate toppingurile</p>
+        <p class="mt-2 font-bold text-brand">46 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm relative">
+       <span class="absolute top-3 right-3 bg-gold text-white text-xs font-bold px-2 py-1 rounded shimmer">⭐ Popular</span><img src="https://imageproxy.wolt.com/assets/68a0264ef52a4fe9d4d156d6" alt="Shaorma lipie mare cu vită" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🍽️</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Lipie mare vită</h3>
+        <p class="text-sm text-gray-500 mt-1">Vită marinată 24h, legume, sos special</p>
+        <p class="mt-2 font-bold text-brand">49 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm relative">
+       <span class="absolute top-3 right-3 bg-gold text-white text-xs font-bold px-2 py-1 rounded shimmer">⭐ Popular</span><img src="https://imageproxy.wolt.com/assets/68a026753b13bfd3a588c23a" alt="Shaorma lipie mare amestec" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🍽️</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Lipie mare amestec</h3>
+        <p class="text-sm text-gray-500 mt-1">Best of both: pui + vită, sos Potol</p>
+        <p class="mt-2 font-bold text-brand">48 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm relative">
+       <span class="absolute top-3 right-3 bg-gold text-white text-xs font-bold px-2 py-1 rounded shimmer">⭐ Popular</span><img src="https://imageproxy.wolt.com/assets/693fdd6932c5f705060fcc01" alt="Cheesy shaorma cu pui și brânză topită" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🍽️</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Cheesy shaorma pui</h3>
+        <p class="text-sm text-gray-500 mt-1">Brânză topită, pui suculent, sos cremos</p>
+        <p class="mt-2 font-bold text-brand">46 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm">
+       <img src="https://imageproxy.wolt.com/assets/693fdd9132c5f705060fccfd" alt="Cheesy shaorma cu vită" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🍽️</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Cheesy shaorma vită</h3>
+        <p class="text-sm text-gray-500 mt-1">Vită + brânză cheddar topită, sos BBQ</p>
+        <p class="mt-2 font-bold text-brand">49 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm">
+       <img src="https://imageproxy.wolt.com/assets/693fde47412f4b47cf4c2098" alt="Shaorma barbeque cu pui" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🍽️</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">BBQ shaorma pui</h3>
+        <p class="text-sm text-gray-500 mt-1">Sos barbeque afumat, ceapă caramelizată</p>
+        <p class="mt-2 font-bold text-brand">45 RON</p>
+       </div>
+      </div>
+     </div><!-- Racoritoare -->
+     <div class="menu-panel hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" data-panel="racoritoare">
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm">
+       <img src="https://imageproxy.wolt.com/assets/693fe018ced0c0953ecaf89c" alt="Coca Cola doză răcoritoare" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🥤</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Coca Cola</h3>
+        <p class="mt-2 font-bold text-brand">9 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm">
+       <img src="https://imageproxy.wolt.com/assets/693fe0535e3344e508d19b73" alt="Fanta portocale doză" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🥤</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Fanta</h3>
+        <p class="mt-2 font-bold text-brand">9 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm">
+       <img src="https://imageproxy.wolt.com/assets/693fe0735e3344e508d19b75" alt="Sprite doză" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🥤</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Sprite</h3>
+        <p class="mt-2 font-bold text-brand">9 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm">
+       <img src="https://imageproxy.wolt.com/assets/693fe1465e3344e508d19bb2" alt="Ayran băutură tradițională turcească" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🥤</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Ayran</h3>
+        <p class="text-sm text-gray-500 mt-1">Băutură tradițională turcească din iaurt</p>
+        <p class="mt-2 font-bold text-brand">8 RON</p>
+       </div>
+      </div>
+      <div class="menu-card card-hover bg-white rounded-xl overflow-hidden shadow-sm">
+       <img src="https://imageproxy.wolt.com/assets/693fe11685dac10d9aa7449a" alt="Apă plată sticlă" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23F5E9DA%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23C8341C%22 font-size=%2240%22>🥤</text></svg>'">
+       <div class="p-4">
+        <h3 class="font-semibold">Apă plată</h3>
+        <p class="mt-2 font-bold text-brand">9 RON</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section><!-- GALERIE -->
+  <section id="galerie" class="py-20 px-4">
+   <div class="max-w-7xl mx-auto">
+    <h2 data-template-id="gallery-heading" class="canva-text font-display font-bold text-center mb-10"></h2>
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4"><img data-template-id="gal-1" class="canva-image w-full rounded-xl hover:scale-105 transition-transform duration-300" style="aspect-ratio:4/3;object-fit:cover;" loading="lazy"> <img data-template-id="gal-2" class="canva-image w-full rounded-xl hover:scale-105 transition-transform duration-300" style="aspect-ratio:4/3;object-fit:cover;" loading="lazy"> <img data-template-id="gal-3" class="canva-image w-full rounded-xl hover:scale-105 transition-transform duration-300" style="aspect-ratio:4/3;object-fit:cover;" loading="lazy"> <img data-template-id="gal-4" class="canva-image w-full rounded-xl hover:scale-105 transition-transform duration-300" style="aspect-ratio:4/3;object-fit:cover;" loading="lazy"> <img data-template-id="gal-5" class="canva-image w-full rounded-xl hover:scale-105 transition-transform duration-300" style="aspect-ratio:4/3;object-fit:cover;" loading="lazy"> <img data-template-id="gal-6" class="canva-image w-full rounded-xl hover:scale-105 transition-transform duration-300" style="aspect-ratio:4/3;object-fit:cover;" loading="lazy"> <img data-template-id="gal-7" class="canva-image w-full rounded-xl hover:scale-105 transition-transform duration-300" style="aspect-ratio:4/3;object-fit:cover;" loading="lazy"> <img data-template-id="gal-8" class="canva-image w-full rounded-xl hover:scale-105 transition-transform duration-300" style="aspect-ratio:4/3;object-fit:cover;" loading="lazy">
+    </div>
+   </div>
+  </section><!-- CTA -->
+  <section data-template-id="cta-section" class="canva-section py-16 px-4">
+   <div class="max-w-3xl mx-auto text-center">
+    <h2 data-template-id="cta-title" class="canva-text font-display font-bold mb-4"></h2>
+    <p data-template-id="cta-subtitle" class="canva-text mb-8 opacity-90"></p><a href="tel:+40722262204" data-template-id="cta-button" class="canva-button inline-block px-8 py-4 rounded-full font-bold text-lg transition-transform hover:scale-105"></a>
+   </div>
+  </section><!-- CONTACT -->
+  <section id="contact" class="py-20 px-4 bg-white">
+   <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12">
+    <div class="fade-in">
+     <h2 data-template-id="contact-heading" class="canva-text font-display font-bold mb-6"></h2>
+     <div class="space-y-4">
+      <div class="flex items-start gap-3">
+       <i data-lucide="map-pin" class="w-5 h-5 text-brand mt-0.5"></i>
+       <p data-template-id="contact-address" class="canva-text"></p>
+      </div>
+      <div class="flex items-center gap-3">
+       <i data-lucide="phone" class="w-5 h-5 text-brand"></i><a href="tel:+40722262204" data-template-id="contact-phone" class="canva-text font-semibold hover:text-brand transition-colors"></a>
+      </div>
+      <div class="flex items-start gap-3">
+       <i data-lucide="clock" class="w-5 h-5 text-brand mt-0.5"></i>
+       <p data-template-id="contact-hours" class="canva-text"></p>
+      </div>
+     </div>
+    </div>
+    <div class="fade-in rounded-xl overflow-hidden shadow-lg"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2849.5!2d25.98!3d44.43!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDTCsDI1JzQ4LjAiTiAyNcKwNTgnNDguMCJF!5e0!3m2!1sro!2sro!4v1" width="100%" height="350" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Locația Ali Potol Shaworma pe hartă"></iframe>
+    </div>
+   </div>
+  </section><!-- FOOTER -->
+  <footer data-template-id="footer-section" class="canva-footer py-12 px-4">
+   <div class="max-w-7xl mx-auto grid sm:grid-cols-3 gap-8">
+    <div>
+     <p class="font-display font-bold text-lg text-white mb-2">Ali Potol Shaworma</p>
+     <p data-template-id="footer-slogan" class="canva-text text-sm opacity-80"></p>
+    </div>
+    <div>
+     <p class="font-semibold text-white mb-3">Navigare</p>
+     <nav class="space-y-2 text-sm opacity-80"><a href="#acasa" class="block hover:opacity-100">Acasă</a> <a href="#despre" class="block hover:opacity-100">Despre noi</a> <a href="#meniu" class="block hover:opacity-100">Meniu</a> <a href="#contact" class="block hover:opacity-100">Contact</a>
+     </nav>
+    </div>
+    <div>
+     <p class="font-semibold text-white mb-3">Program</p>
+     <p class="text-sm opacity-80">Luni – Duminică<br>
+      10:00 – 23:00</p>
+    </div>
+   </div>
+   <div class="max-w-7xl mx-auto mt-10 pt-6 border-t border-white/20 text-center">
+    <p data-template-id="footer-copyright" class="canva-text text-sm opacity-60"></p>
+   </div>
+  </footer>
+  <script src="/_sdk/e063511df281944a.editing_sdk.js" integrity="sha512-Xa8p4aPfoMxVnzxQE2WAG0FfoaPLxdjOJMfUZGm1yZosJTYmnNDvgLkJ2EoN0i3zxjeQVAzUMSXNvTKQVqbXyQ=="></script>
+  <script>
+        // Hamburger
+        document.getElementById('hamburger-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(a => {
+            a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden'));
+        });
+
+        // Menu tabs
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.tab-btn').forEach(b => { b.classList.remove('tab-active'); b.classList.add('text-gray-500'); });
+                btn.classList.add('tab-active'); btn.classList.remove('text-gray-500');
+                const tab = btn.dataset.tab;
+                document.querySelectorAll('.menu-panel').forEach(p => p.classList.add('hidden'));
+                document.querySelector(`[data-panel="${tab}"]`).classList.remove('hidden');
+            });
+        });
+
+        // Scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', (e) => {
+                const target = document.querySelector(a.getAttribute('href'));
+                if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+            });
+        });
+
+        lucide.createIcons();
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a170868cb70b0541',t:'MTc4MzM2MTAwMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
